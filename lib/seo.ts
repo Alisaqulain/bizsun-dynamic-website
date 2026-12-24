@@ -10,9 +10,9 @@ export const ROBOTS_SITEMAP_URL = `${SITE_URL}/sitemap.xml`;
 
 export const defaultMetadata = {
   siteName: "Bizsun Creative",
-  title: "IT Company in Bangalore | Digital Marketing & Web Development | Bizsun Creative",
+  title: "Top IT Company in Bangalore & Electronic City | Bizsun Creative",
   description:
-    "Bizsun Creative is an IT company in Bangalore & Bengaluru (BTM Layout, near Electronic City) offering digital marketing, SEO, web development, software, and branding services.",
+    "Bizsun Creative is a top IT company & creative digital marketing agency in Bangalore, near Electronic City — software, website & app development, SEO, Google Ads and branding.",
   keywords: [...localKeywords],
   openGraph: {
     type: "website" as const,
@@ -26,6 +26,14 @@ export const defaultMetadata = {
 export const routes = [
   { path: "/", priority: 1, changeFrequency: "weekly" as const },
   { path: "/digital-marketing-agency-bangalore", priority: 0.95, changeFrequency: "weekly" as const },
+  { path: "/it-company-in-bangalore", priority: 0.95, changeFrequency: "weekly" as const },
+  { path: "/it-company-in-electronic-city", priority: 0.95, changeFrequency: "weekly" as const },
+  { path: "/digital-marketing-company-in-bangalore", priority: 0.95, changeFrequency: "weekly" as const },
+  { path: "/digital-marketing-agency-in-electronic-city", priority: 0.9, changeFrequency: "weekly" as const },
+  { path: "/creative-agency-in-electronic-city", priority: 0.9, changeFrequency: "weekly" as const },
+  { path: "/web-development-company-in-bangalore", priority: 0.9, changeFrequency: "weekly" as const },
+  { path: "/seo-company-in-bangalore", priority: 0.9, changeFrequency: "weekly" as const },
+  { path: "/software-company-in-bangalore", priority: 0.9, changeFrequency: "weekly" as const },
   { path: "/about-us", priority: 0.9, changeFrequency: "monthly" as const },
   { path: "/contact", priority: 0.9, changeFrequency: "monthly" as const },
   { path: "/software", priority: 0.9, changeFrequency: "monthly" as const },

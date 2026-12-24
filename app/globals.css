@@ -1090,3 +1090,64 @@ body {
   background: #1a1a1a;
   color: #ffffff;
 }
+
+/* ───────────────────────── Smoothness & performance ───────────────────────── */
+
+/* Lenis smooth scroll (recommended base styles) */
+html.lenis, html.lenis body { height: auto; }
+.lenis:not(.lenis-autoToggle).lenis-stopped { overflow: clip; }
+.lenis [data-lenis-prevent] { overscroll-behavior: contain; }
+
+/* Promote continuously animated / moving layers to the GPU so blur is rasterised once */
+.orb,
+.section-orb,
+.cursor-layer,
+.animate-marquee,
+.gallery-slider-track,
+.team-slider-track {
+  will-change: transform;
+  backface-visibility: hidden;
+}
+
+/* Keep section orb painting isolated from the rest of the page */
+.section-glow-orbs,
+.animated-bg {
+  contain: strict;
+}
+
+/* Fixed background lives on its own compositor layer → no repaint while scrolling */
+.animated-bg {
+  transform: translateZ(0);
+}
+
+/* Phones & tablets: drop the most expensive effects (frosted glass over an animated background) */
+@media (max-width: 767px) {
+  .glow-card,
+  .glow-card * {
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+  }
+  .section-orb {
+    animation: none;
+    filter: blur(60px);
+  }
+  .orb { filter: blur(60px); }
+}
+
+/* No hover devices: hover spotlights are invisible anyway */
+@media (hover: none) {
+  .section-glow-spotlight,
+  .glow-card-spotlight { display: none; }
+}
+
+/* Respect the OS "reduce motion" setting */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

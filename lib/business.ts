@@ -42,16 +42,31 @@ export const business = {
 } as const;
 
 export const localKeywords = [
+  // IT company
   "IT company in Bangalore",
   "IT company in Bengaluru",
+  "top IT company in Bangalore",
+  "best IT company in Bangalore",
+  "top 10 IT companies in Bangalore",
+  "IT company in Electronic City",
+  "IT companies in Electronic City Bangalore",
+  "IT company near Electronic City",
+  "IT company in BTM Layout",
+  "software company in Bangalore",
+  "software company in Electronic City",
+  // Digital marketing
+  "digital marketing company in Bangalore",
   "digital marketing agency in Bangalore",
   "digital marketing agency in Bengaluru",
-  "web development company in Bangalore",
+  "best digital marketing company in Bangalore",
+  "top digital marketing companies in Bangalore",
+  "digital marketing agency in Electronic City",
   "SEO company in Bangalore",
-  "software company in Bangalore",
-  "IT company in BTM Layout",
-  "IT company near Electronic City",
-  "branding agency in Bangalore",
-  "creative agency in Bangalore",
   "social media marketing agency in Bangalore",
+  // Creative & web
+  "creative agency in Bangalore",
+  "creative agency in Electronic City",
+  "branding agency in Bangalore",
+  "web development company in Bangalore",
+  "website design company in Bangalore",
 ] as const;

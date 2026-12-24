@@ -48,13 +48,13 @@ export default function DigitalPage() {
         <main className="container mx-auto px-6 py-20 flex flex-col items-center text-center relative min-h-[80vh]">
           {/* Labels with arrows */}
           <div className="absolute top-10 right-[30%] animate-float animation-delay-100 hidden sm:block">
-             <img src="/Group 27166.png" alt="" />
+             <img loading="lazy" decoding="async" src="/Group 27166.png" alt="" />
           </div>
           <div className="absolute top-110 left-[7%] animate-float animation-delay-300 hidden sm:block">
-            <img src="/Group 27165.png" alt="" />
+            <img loading="lazy" decoding="async" src="/Group 27165.png" alt="" />
           </div>
           <div className="absolute top-110 right-[2%] animate-float animation-delay-500 hidden sm:block">
-              <img src="/Group 27164.png" alt="" />
+              <img loading="lazy" decoding="async" src="/Group 27164.png" alt="" />
           </div>
 
           {/* Main Headline */}
@@ -159,16 +159,16 @@ Real Business Growth
                 {/* Right: Four-Step Process Grid */}
                 <div className="grid grid-cols-2 gap-6">
                   {/* Step 01: UNDERSTAND */}
-                 <img src="/2.png" alt="" />
+                 <img loading="lazy" decoding="async" src="/2.png" alt="" />
 
                   {/* Step 02: STRATEGIZE */}
-                  <img src="/2 (1).png" alt="" />
+                  <img loading="lazy" decoding="async" src="/2 (1).png" alt="" />
 
                   {/* Step 03: EXECUTE */}
-                <img src="/3.png" alt="" />
+                <img loading="lazy" decoding="async" src="/3.png" alt="" />
 
                   {/* Step 04: OPTIMIZE & SCALE */}
-                 <img src="/4.png" alt="" />
+                 <img loading="lazy" decoding="async" src="/4.png" alt="" />
                 </div>
               </div>
             </div>
@@ -260,11 +260,11 @@ Real Business Growth
                   Why Businesses Choose Us
                 </h2>
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6">
-                 <img src="/2 (3).png" alt="" />
-                 <img src="/3 (1).png" alt="" />
-                 <img src="/5.png" alt="" />
-                <img src="/4 (1).png" alt="" />
-                 <img src="/6.png" alt="" />
+                 <img loading="lazy" decoding="async" src="/2 (3).png" alt="" />
+                 <img loading="lazy" decoding="async" src="/3 (1).png" alt="" />
+                 <img loading="lazy" decoding="async" src="/5.png" alt="" />
+                <img loading="lazy" decoding="async" src="/4 (1).png" alt="" />
+                 <img loading="lazy" decoding="async" src="/6.png" alt="" />
                 </div>
               </div>
 

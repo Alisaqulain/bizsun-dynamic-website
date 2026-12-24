@@ -1,6 +1,7 @@
 "use client";
 
-import { useRef, type ReactNode, type MouseEvent } from "react";
+import type { ReactNode } from "react";
+import { usePointerVars } from "./usePointerVars";
 
 type GlowVariant = "green" | "orange" | "blue" | "mixed";
 
@@ -18,21 +19,13 @@ export default function SectionGlow({
   id,
   variant = "green",
 }: SectionGlowProps) {
-  const ref = useRef<HTMLElement>(null);
-
-  const onMove = (e: MouseEvent<HTMLElement>) => {
-    const el = ref.current;
-    if (!el) return;
-    const rect = el.getBoundingClientRect();
-    el.style.setProperty("--sx", `${e.clientX - rect.left}px`);
-    el.style.setProperty("--sy", `${e.clientY - rect.top}px`);
-  };
+  const { ref, onMouseMove } = usePointerVars<HTMLElement>("--sx", "--sy");
 
   return (
     <section
       ref={ref}
       id={id}
-      onMouseMove={onMove}
+      onMouseMove={onMouseMove}
       className={`section-glow section-glow--${variant} ${className}`}
     >
       <div className="section-glow-orbs" aria-hidden="true">
@@ -54,18 +47,10 @@ export function HoverLight({
   children: ReactNode;
   className?: string;
 }) {
-  const ref = useRef<HTMLDivElement>(null);
-
-  const onMove = (e: MouseEvent<HTMLDivElement>) => {
-    const el = ref.current;
-    if (!el) return;
-    const rect = el.getBoundingClientRect();
-    el.style.setProperty("--hx", `${e.clientX - rect.left}px`);
-    el.style.setProperty("--hy", `${e.clientY - rect.top}px`);
-  };
+  const { ref, onMouseMove } = usePointerVars<HTMLDivElement>("--hx", "--hy");
 
   return (
-    <div ref={ref} onMouseMove={onMove} className={`hover-light ${className}`}>
+    <div ref={ref} onMouseMove={onMouseMove} className={`hover-light ${className}`}>
       <div className="hover-light-glow" aria-hidden="true" />
       <div className="relative z-10">{children}</div>
     </div>

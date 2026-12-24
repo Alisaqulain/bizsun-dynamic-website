@@ -27,10 +27,15 @@ const links = {
     { href: "/industry-focused", label: "Industry Focused" },
   ],
   Bangalore: [
-    { href: "/digital-marketing-agency-bangalore", label: "Digital Marketing in Bangalore" },
-    { href: "/digital", label: "SEO & Digital Marketing" },
-    { href: "/app-web-development", label: "Web Development" },
-    { href: "/software", label: "Software / IT Services" },
+    { href: "/it-company-in-bangalore", label: "IT Company in Bangalore" },
+    { href: "/it-company-in-electronic-city", label: "IT Company in Electronic City" },
+    { href: "/digital-marketing-company-in-bangalore", label: "Digital Marketing Company" },
+    { href: "/digital-marketing-agency-in-electronic-city", label: "Digital Marketing Electronic City" },
+    { href: "/creative-agency-in-electronic-city", label: "Creative Agency Electronic City" },
+    { href: "/web-development-company-in-bangalore", label: "Web Development Bangalore" },
+    { href: "/seo-company-in-bangalore", label: "SEO Company in Bangalore" },
+    { href: "/software-company-in-bangalore", label: "Software Company Bangalore" },
+    { href: "/digital-marketing-agency-bangalore", label: "Digital Marketing Agency" },
   ],
 };
 
@@ -63,7 +68,7 @@ export default function HomeFooter() {
   return (
     <footer className="relative z-20 isolate w-full">
       <SectionGlow variant="green" className="border-t border-white/10 pt-16 sm:pt-20 pb-0 w-full">
-        <GlowCard className="w-full rounded-none border-x-0 border-b-0 border-white/10 bg-white/[0.03] backdrop-blur-xl overflow-hidden">
+        <GlowCard className="w-full rounded-none border-x-0 border-b-0 border-white/10 bg-white/[0.03] backdrop-blur-md overflow-hidden">
           <div className="w-full px-6 sm:px-10 lg:px-16 xl:px-20 py-10 sm:py-12 lg:py-14">
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-10 xl:gap-12 items-start w-full">
                 {/* Brand / CTA */}

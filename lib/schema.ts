@@ -99,3 +99,47 @@ export function faqPageSchema(faqs: FaqItem[]) {
     })),
   };
 }
+
+export function serviceSchema({
+  name,
+  description,
+  serviceType,
+  path,
+  areas,
+  offers,
+}: {
+  name: string;
+  description: string;
+  serviceType: string;
+  path: string;
+  areas: string[];
+  offers: string[];
+}) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name,
+    description,
+    serviceType,
+    url: `${SITE_URL}${path}`,
+    provider: {
+      "@type": "ProfessionalService",
+      name: business.name,
+      url: SITE_URL,
+      telephone: business.phone,
+      address: postalAddress(),
+    },
+    areaServed: [
+      { "@type": "City", name: "Bengaluru" },
+      ...areas.map((name) => ({ "@type": "Place", name: `${name}, Bengaluru` })),
+    ],
+    hasOfferCatalog: {
+      "@type": "OfferCatalog",
+      name,
+      itemListElement: offers.map((o) => ({
+        "@type": "Offer",
+        itemOffered: { "@type": "Service", name: o },
+      })),
+    },
+  };
+}

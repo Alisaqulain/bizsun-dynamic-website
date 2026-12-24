@@ -11,7 +11,7 @@ export default function HeroSection() {
       <div className="w-full px-5 sm:px-8 lg:px-12">
         <GlowCard className="w-full rounded-3xl p-8 sm:p-12 lg:p-16 xl:p-20 bg-white/[0.03] backdrop-blur-md border border-white/10 text-center">
           <Reveal delay={0.1} className="flex justify-center">
-            <SectionTag>Digital Agency</SectionTag>
+            <SectionTag>IT Company &amp; Digital Agency in Bangalore · Electronic City</SectionTag>
           </Reveal>
 
           <Reveal delay={0.2}>
