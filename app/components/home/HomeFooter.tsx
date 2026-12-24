@@ -92,10 +92,10 @@ export default function HomeFooter() {
                     Strategy, design, and technology — built to help ambitious brands grow with clarity and confidence.
                   </p>
                   <a
-                    href="mailto:info@bizsoncreative.com"
+                    href="mailto:contact@bizsuncreative.com"
                     className="text-sm text-zinc-400 hover:text-brand-green transition-colors mb-6 block"
                   >
-                    info@bizsoncreative.com
+                    contact@bizsuncreative.com
                   </a>
                   <div className="mt-auto flex flex-wrap gap-3">
                     <Link href="/get-started" className="btn-glow text-sm">

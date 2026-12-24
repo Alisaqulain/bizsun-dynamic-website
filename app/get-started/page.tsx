@@ -45,8 +45,8 @@ export default function GetStartedPage() {
               priority
             />
           </Link>
-          <a href="tel:+917044178863" className="text-sm text-zinc-400 hover:text-brand-green transition-colors hidden sm:block">
-            +91 7044178863
+          <a href="tel:+919113661064" className="text-sm text-zinc-400 hover:text-brand-green transition-colors hidden sm:block">
+            +91 9113661064
           </a>
         </div>
       </header>
@@ -72,7 +72,7 @@ export default function GetStartedPage() {
               <p className="text-zinc-400 text-base sm:text-lg leading-relaxed mb-8 max-w-lg">
                 Share a few details and connect directly with{" "}
                 <strong className="text-white font-medium">Abhinav</strong>, founder of Bizsun
-                Creative — IIT Madras alumnus and strategic lead for every project.
+                Creative — IIT Madras Alumni and strategic lead for every project.
               </p>
 
               <ul className="space-y-3 mb-8">

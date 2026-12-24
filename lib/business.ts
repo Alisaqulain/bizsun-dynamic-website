@@ -2,9 +2,9 @@
 export const business = {
   name: "Bizsun Creative",
   url: "https://www.bizsuncreative.com",
-  email: "info@bizsoncreative.com",
-  phone: "+917044178863",
-  phoneDisplay: "+91 7044178863",
+  email: "contact@bizsuncreative.com",
+  phone: "+919113661064",
+  phoneDisplay: "+91 9113661064",
   address: {
     streetAddress:
       "3rd Floor, Bus Stand, Sy No. 35/2, Hosur Main Road, above Dr. Aravind's IVF, near Electronic City, Dollar Layout, Konappana Agrahara, BTM Layout",

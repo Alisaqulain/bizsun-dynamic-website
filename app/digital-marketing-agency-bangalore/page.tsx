@@ -43,7 +43,7 @@ const faqs = [
   {
     question: "How can I get a quote for digital marketing or web development?",
     answer:
-      "Contact us via phone at +91 7044178863, email at info@bizsoncreative.com, or visit our BTM Layout office during business hours.",
+      "Contact us via phone at +91 9113661064, email at contact@bizsuncreative.com, or visit our BTM Layout office during business hours.",
   },
 ];
 
