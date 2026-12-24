@@ -1,28 +1,15 @@
-import type { Metadata } from "next";
 import HomePage from "./components/home/HomePage";
+import { createPageMetadata } from "@/lib/metadata";
+import { localKeywords } from "@/lib/business";
 
-export const metadata: Metadata = {
-  title: "Digital Agency | Software, Marketing, Design & Technology",
+export const metadata = createPageMetadata({
+  title: "Top IT Company in Bangalore & Electronic City | Digital Marketing | Bizsun Creative",
   description:
-    "Bizsun Creative builds scalable digital growth with strategy, design & technology. Custom software, digital marketing, SEO, branding, web & app development, analytics & automation for businesses.",
-  keywords: [
-    "digital agency",
-    "software development",
-    "digital marketing",
-    "web development",
-    "app development",
-    "branding",
-    "SEO",
-    "digital growth",
-    "Bizsun Creative",
-  ],
-  openGraph: {
-    title: "Bizsun Creative | Building Scalable Digital Growth",
-    description:
-      "Strategy, design & technology. Software development, digital marketing, branding, web & app development, analytics & automation.",
-    url: "/",
-  },
-};
+    "Bizsun Creative — top IT company & creative digital marketing agency in Bangalore, near Electronic City. Software, website & app development, SEO, ads & branding. Free consultation.",
+  path: "/",
+  keywords: [...localKeywords],
+  absoluteTitle: true,
+});
 
 export default function Home() {
   return <HomePage />;

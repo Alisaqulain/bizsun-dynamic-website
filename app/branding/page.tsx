@@ -8,13 +8,15 @@ import Footer from "../components/Footer";
 import TestimonialSection from "@/components/TestimonialSection";
 import TeamSection from "../components/TeamSection";
 import TrustSection from "../components/TrustSection";
+import { SITE_URL } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: "Website & Branding | Design, UI/UX & Brand Identity",
+  title: "Branding Agency in Bangalore | Website Design & Brand Identity",
   description:
-    "Website design & development, UI/UX design, branding and creative design. Responsive websites and brand identity that build trust and drive growth.",
-  keywords: ["website design", "branding", "UI/UX design", "brand identity", "web development", "creative design"],
-  openGraph: { title: "Website & Branding Services | Bizsun Creative", url: "/branding" },
+    "Branding agency in Bangalore & Bengaluru — website design, UI/UX, logos, and brand identity by Bizsun Creative, IT company in BTM Layout near Electronic City.",
+  keywords: ["branding agency in Bangalore", "creative agency in Bangalore", "website design company in Bangalore", "IT company in Bengaluru"],
+  openGraph: { title: "Branding Agency in Bangalore | Bizsun Creative", url: "/branding" },
+  alternates: { canonical: `${SITE_URL}/branding` },
 };
 
 export default function BrandingPage() {
@@ -44,13 +46,13 @@ export default function BrandingPage() {
         <main className="container mx-auto px-4 sm:px-6 py-12 sm:py-16 md:py-20 flex flex-col items-center text-center relative min-h-[60vh] sm:min-h-[70vh] md:min-h-[80vh]">
           {/* Labels with arrows - hidden on mobile */}
           <div className="hidden md:block absolute top-10 right-[30%] animate-float animation-delay-100">
-            <img src="/Group 27166.png" alt="" />
+            <img loading="lazy" decoding="async" src="/Group 27166.png" alt="" />
           </div>
           <div className="hidden md:block absolute top-[460px] left-[7%] animate-float animation-delay-300">
-            <img src="/Group 27165.png" alt="" />
+            <img loading="lazy" decoding="async" src="/Group 27165.png" alt="" />
           </div>
           <div className="hidden md:block absolute top-[410px] right-[2%] animate-float animation-delay-500">
-            <img src="/Group 27164.png" alt=""/>
+            <img loading="lazy" decoding="async" src="/Group 27164.png" alt=""/>
           </div>
 
           {/* Main Headline */}
@@ -175,16 +177,16 @@ export default function BrandingPage() {
 
                 <div className="grid grid-cols-2 gap-6">
                   {/* Step 01: UNDERSTAND */}
-                  <img src="/digital 1.1.svg" alt="" />
+                  <img loading="lazy" decoding="async" src="/digital 1.1.svg" alt="" />
 
                   {/* Step 02: STRATEGIZE */}
-                  <img src="/digital 1.2.svg" alt="" />
+                  <img loading="lazy" decoding="async" src="/digital 1.2.svg" alt="" />
 
                   {/* Step 03: EXECUTE */}
-                  <img src="/digital 1.3.svg" alt="" />
+                  <img loading="lazy" decoding="async" src="/digital 1.3.svg" alt="" />
 
                   {/* Step 04: OPTIMIZE & SCALE */}
-                  <img src="/digital 1.4.svg" alt="" />
+                  <img loading="lazy" decoding="async" src="/digital 1.4.svg" alt="" />
                 </div>
               </div>
             </div>
@@ -260,11 +262,11 @@ export default function BrandingPage() {
                 Why Businesses Choose Us
               </h2>
               <div className="flex flex-wrap md:flex-nowrap gap-2 md:gap-4">
-                <img src="/digital 2.1.png" alt="" className="flex-shrink-0 w-32 md:w-60 h-auto object-contain" />
-                <img src="/digital 2.2.png" alt="" className="flex-shrink-0 w-32 md:w-60 h-auto object-contain" />
-                <img src="/digital 2.3.png" alt="" className="flex-shrink-0 w-32 md:w-60 h-auto object-contain" />
-                <img src="/digital 2.4.png" alt="" className="flex-shrink-0 w-32 md:w-60 h-auto object-contain" />
-                <img src="/digital 2.5.png" alt="" className="flex-shrink-0 w-32 md:w-60 h-auto object-contain" />
+                <img loading="lazy" decoding="async" src="/digital 2.1.png" alt="" className="flex-shrink-0 w-32 md:w-60 h-auto object-contain" />
+                <img loading="lazy" decoding="async" src="/digital 2.2.png" alt="" className="flex-shrink-0 w-32 md:w-60 h-auto object-contain" />
+                <img loading="lazy" decoding="async" src="/digital 2.3.png" alt="" className="flex-shrink-0 w-32 md:w-60 h-auto object-contain" />
+                <img loading="lazy" decoding="async" src="/digital 2.4.png" alt="" className="flex-shrink-0 w-32 md:w-60 h-auto object-contain" />
+                <img loading="lazy" decoding="async" src="/digital 2.5.png" alt="" className="flex-shrink-0 w-32 md:w-60 h-auto object-contain" />
               </div>
             </div>
 

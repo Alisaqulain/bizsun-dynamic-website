@@ -7,13 +7,15 @@ import Footer from "../components/Footer";
 import TestimonialSection from "@/components/TestimonialSection";
 import TeamSection from "../components/TeamSection";
 import TrustSection from "../components/TrustSection";
+import { SITE_URL } from "@/lib/seo";
 
 export const metadata = {
-  title: "Digital Marketing | SEO, Social Media & Content",
+  title: "Digital Marketing Agency in Bangalore | SEO & Social Media",
   description:
-    "Digital marketing services: SEO, SEM, social media marketing, content marketing, and email marketing. Data-driven campaigns that drive growth and engagement.",
-  keywords: ["digital marketing", "SEO services", "SEM", "social media marketing", "content marketing", "email marketing"],
-  openGraph: { title: "Digital Marketing Services | Bizsun Creative", url: "/digital" },
+    "Digital marketing agency in Bangalore & Bengaluru — SEO, SEM, social media, and content marketing by Bizsun Creative, IT company in BTM Layout near Electronic City.",
+  keywords: ["digital marketing agency in Bangalore", "SEO company in Bangalore", "social media marketing Bangalore", "IT company in Bengaluru"],
+  openGraph: { title: "Digital Marketing in Bangalore | Bizsun Creative", url: "/digital" },
+  alternates: { canonical: `${SITE_URL}/digital` },
 };
 
 export default function DigitalPage() {
@@ -46,13 +48,13 @@ export default function DigitalPage() {
         <main className="container mx-auto px-6 py-20 flex flex-col items-center text-center relative min-h-[80vh]">
           {/* Labels with arrows */}
           <div className="absolute top-10 right-[30%] animate-float animation-delay-100 hidden sm:block">
-             <img src="/Group 27166.png" alt="" />
+             <img loading="lazy" decoding="async" src="/Group 27166.png" alt="" />
           </div>
           <div className="absolute top-110 left-[7%] animate-float animation-delay-300 hidden sm:block">
-            <img src="/Group 27165.png" alt="" />
+            <img loading="lazy" decoding="async" src="/Group 27165.png" alt="" />
           </div>
           <div className="absolute top-110 right-[2%] animate-float animation-delay-500 hidden sm:block">
-              <img src="/Group 27164.png" alt="" />
+              <img loading="lazy" decoding="async" src="/Group 27164.png" alt="" />
           </div>
 
           {/* Main Headline */}
@@ -157,16 +159,16 @@ Real Business Growth
                 {/* Right: Four-Step Process Grid */}
                 <div className="grid grid-cols-2 gap-6">
                   {/* Step 01: UNDERSTAND */}
-                 <img src="/2.png" alt="" />
+                 <img loading="lazy" decoding="async" src="/2.png" alt="" />
 
                   {/* Step 02: STRATEGIZE */}
-                  <img src="/2 (1).png" alt="" />
+                  <img loading="lazy" decoding="async" src="/2 (1).png" alt="" />
 
                   {/* Step 03: EXECUTE */}
-                <img src="/3.png" alt="" />
+                <img loading="lazy" decoding="async" src="/3.png" alt="" />
 
                   {/* Step 04: OPTIMIZE & SCALE */}
-                 <img src="/4.png" alt="" />
+                 <img loading="lazy" decoding="async" src="/4.png" alt="" />
                 </div>
               </div>
             </div>
@@ -258,11 +260,11 @@ Real Business Growth
                   Why Businesses Choose Us
                 </h2>
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6">
-                 <img src="/2 (3).png" alt="" />
-                 <img src="/3 (1).png" alt="" />
-                 <img src="/5.png" alt="" />
-                <img src="/4 (1).png" alt="" />
-                 <img src="/6.png" alt="" />
+                 <img loading="lazy" decoding="async" src="/2 (3).png" alt="" />
+                 <img loading="lazy" decoding="async" src="/3 (1).png" alt="" />
+                 <img loading="lazy" decoding="async" src="/5.png" alt="" />
+                <img loading="lazy" decoding="async" src="/4 (1).png" alt="" />
+                 <img loading="lazy" decoding="async" src="/6.png" alt="" />
                 </div>
               </div>
 

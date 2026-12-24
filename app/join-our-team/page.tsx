@@ -348,27 +348,27 @@ export default function JoinOurTeam() {
               <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4 sm:gap-6">
                 {/* Graphic Designer */}
                 <div className="w-full">
-                  <img src="/2 (6).png" alt="Graphic Designer" className="w-full h-auto rounded-2xl" />
+                  <img loading="lazy" decoding="async" src="/2 (6).png" alt="Graphic Designer" className="w-full h-auto rounded-2xl" />
                 </div>
 
                 {/* Video Editor */}
                 <div className="w-full">
-                  <img src="/16.png" alt="Video Editor" className="w-full h-auto rounded-2xl" />
+                  <img loading="lazy" decoding="async" src="/16.png" alt="Video Editor" className="w-full h-auto rounded-2xl" />
                 </div>
 
                 {/* Digital Marketing Executive */}
                 <div className="w-full">
-                  <img src="/17.png" alt="Digital Marketing Executive" className="w-full h-auto rounded-2xl" />
+                  <img loading="lazy" decoding="async" src="/17.png" alt="Digital Marketing Executive" className="w-full h-auto rounded-2xl" />
                 </div>
 
                 {/* Content Writer */}
                 <div className="w-full">
-                  <img src="/19.png" alt="Content Writer" className="w-full h-auto rounded-2xl" />
+                  <img loading="lazy" decoding="async" src="/19.png" alt="Content Writer" className="w-full h-auto rounded-2xl" />
                 </div>
 
                 {/* UI/UX Designer */}
                 <div className="w-full">
-                  <img src="/18.png" alt="UI/UX Designer" className="w-full h-auto rounded-2xl" />
+                  <img loading="lazy" decoding="async" src="/18.png" alt="UI/UX Designer" className="w-full h-auto rounded-2xl" />
                 </div>
               </div>
 
@@ -376,17 +376,17 @@ export default function JoinOurTeam() {
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 lg:max-w-xl lg:mx-auto">
                 {/* Web Developer */}
                 <div className="w-full">
-                  <img src="/22.png" alt="Web Developer" className="w-full h-auto rounded-2xl" />
+                  <img loading="lazy" decoding="async" src="/22.png" alt="Web Developer" className="w-full h-auto rounded-2xl" />
                 </div>
 
                 {/* Social Media Manager */}
                 <div className="w-full">
-                  <img src="/20.png" alt="Social Media Manager" className="w-full h-auto rounded-2xl" />
+                  <img loading="lazy" decoding="async" src="/20.png" alt="Social Media Manager" className="w-full h-auto rounded-2xl" />
                 </div>
 
                 {/* Business Development / Client Coordinator */}
                 <div className="w-full">
-                  <img src="/23.png" alt="Business Development / Client Coordinator" className="w-full h-auto rounded-2xl" />
+                  <img loading="lazy" decoding="async" src="/23.png" alt="Business Development / Client Coordinator" className="w-full h-auto rounded-2xl" />
                 </div>
               </div>
             </div>

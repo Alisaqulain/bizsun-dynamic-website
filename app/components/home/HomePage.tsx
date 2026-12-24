@@ -1,6 +1,5 @@
 "use client";
 
-import SmoothScroll from "./SmoothScroll";
 import HomeHeader from "./HomeHeader";
 import HeroSection from "./HeroSection";
 import TrustSection from "../TrustSection";
@@ -17,7 +16,7 @@ import FAQSection from "../../faq-section";
 
 export default function HomePage() {
   return (
-    <SmoothScroll>
+    <>
       <div className="has-fixed-header relative min-h-screen bg-[#050505] text-white overflow-x-hidden">
         <AnimatedBackground />
         <CursorGlow />
@@ -42,6 +41,6 @@ export default function HomePage() {
           <HomeFooter />
         </div>
       </div>
-    </SmoothScroll>
+    </>
   );
 }

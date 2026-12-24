@@ -26,12 +26,23 @@ const links = {
     { href: "/automation", label: "Automation & CRM" },
     { href: "/industry-focused", label: "Industry Focused" },
   ],
+  Bangalore: [
+    { href: "/it-company-in-bangalore", label: "IT Company in Bangalore" },
+    { href: "/it-company-in-electronic-city", label: "IT Company in Electronic City" },
+    { href: "/digital-marketing-company-in-bangalore", label: "Digital Marketing Company" },
+    { href: "/digital-marketing-agency-in-electronic-city", label: "Digital Marketing Electronic City" },
+    { href: "/creative-agency-in-electronic-city", label: "Creative Agency Electronic City" },
+    { href: "/web-development-company-in-bangalore", label: "Web Development Bangalore" },
+    { href: "/seo-company-in-bangalore", label: "SEO Company in Bangalore" },
+    { href: "/software-company-in-bangalore", label: "Software Company Bangalore" },
+    { href: "/digital-marketing-agency-bangalore", label: "Digital Marketing Agency" },
+  ],
 };
 
 const socials = [
-  { label: "LinkedIn", href: "https://linkedin.com" },
-  { label: "Instagram", href: "https://instagram.com" },
-  { label: "Twitter", href: "https://twitter.com" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/bizsun-creative-1973543a5/" },
+  { label: "Instagram", href: "https://www.instagram.com/bizsun_creatives/" },
+  { label: "Facebook", href: "https://www.facebook.com/bizsuncreative/" },
 ];
 
 function FooterColumn({
@@ -57,18 +68,18 @@ export default function HomeFooter() {
   return (
     <footer className="relative z-20 isolate w-full">
       <SectionGlow variant="green" className="border-t border-white/10 pt-16 sm:pt-20 pb-0 w-full">
-        <GlowCard className="w-full rounded-none border-x-0 border-b-0 border-white/10 bg-white/[0.03] backdrop-blur-xl overflow-hidden">
+        <GlowCard className="w-full rounded-none border-x-0 border-b-0 border-white/10 bg-white/[0.03] backdrop-blur-md overflow-hidden">
           <div className="w-full px-6 sm:px-10 lg:px-16 xl:px-20 py-10 sm:py-12 lg:py-14">
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-10 xl:gap-12 items-start w-full">
                 {/* Brand / CTA */}
                 <div className="lg:col-span-4 flex flex-col h-full">
                   <Link href="/" className="inline-block mb-6 w-fit">
                     <Image
-                      src="/logo.png"
+                      src="/bizsun-logo.png"
                       alt="Bizsun Creative"
-                      width={130}
-                      height={44}
-                      className="h-9 w-auto brightness-110"
+                      width={220}
+                      height={56}
+                      className="h-10 w-auto sm:h-11"
                     />
                   </Link>
                   <p className="text-[11px] uppercase tracking-[0.2em] text-zinc-500 mb-2">
@@ -120,29 +131,6 @@ export default function HomeFooter() {
                   </div>
                 ))}
 
-                {/* Contact quick info */}
-                <div className="lg:col-span-2 sm:col-span-2">
-                  <FooterColumn title="Get in Touch">
-                    <ul className="space-y-3 text-sm text-zinc-400">
-                      <li>
-                        <span className="block text-[10px] uppercase tracking-widest text-zinc-600 mb-1">Email</span>
-                        <a href="mailto:contact@bizsuncreative.com" className="link-glow hover:text-white transition-colors">
-                          contact@bizsuncreative.com
-                        </a>
-                      </li>
-                      <li>
-                        <span className="block text-[10px] uppercase tracking-widest text-zinc-600 mb-1">Careers</span>
-                        <Link href="/join-our-team" className="link-glow hover:text-white transition-colors">
-                          Join Our Team
-                        </Link>
-                      </li>
-                      <li>
-                        <span className="block text-[10px] uppercase tracking-widest text-zinc-600 mb-1">Location</span>
-                        <span className="text-zinc-400">India · Remote Worldwide</span>
-                      </li>
-                    </ul>
-                  </FooterColumn>
-                </div>
               </div>
             </div>
 

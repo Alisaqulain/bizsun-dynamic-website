@@ -102,7 +102,7 @@ function CompanyLogo({ company }: { company: (typeof companies)[0] }) {
 
 function TrustedCompaniesCard() {
   return (
-    <GlowCard className="rounded-3xl overflow-hidden border border-white/15 bg-white/[0.04] backdrop-blur-xl shadow-[0_0_80px_rgba(100,203,113,0.08)]">
+    <GlowCard className="rounded-3xl overflow-hidden border border-white/15 bg-white/[0.04] backdrop-blur-md shadow-[0_0_80px_rgba(100,203,113,0.08)]">
       <div className="flex justify-center pt-8 sm:pt-10 pb-6">
         <span className="trust-badge inline-flex items-center gap-2.5 px-6 py-2.5 rounded-full border border-brand-green/50 bg-brand-green/15 text-brand-green text-sm font-semibold tracking-wide shadow-[0_0_20px_rgba(100,203,113,0.2)]">
           <span className="w-2 h-2 rounded-full bg-brand-green animate-pulse shadow-[0_0_8px_#64CB71]" />
